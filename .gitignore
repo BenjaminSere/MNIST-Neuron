@@ -1,0 +1,54 @@
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Modèles et données entraînés
+*.npz
+*.pkl
+*.pth
+*.h5
+*.model
+
+# Données volumineuses
+data/
+datasets/
+
+# IDE et éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+
+# Fichiers temporaires
+*.tmp
+*.log
+.ipynb_checkpoints/
+
+# Fichiers spécifiques au projet
+models/BADMODEL.npz
+models/best_model.pkl99.npz
